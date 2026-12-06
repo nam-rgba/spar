@@ -18,7 +18,7 @@ export const Logo = ({ justImg, justTxt, className }: LogoProps) => {
       {!justTxt && <img src={logo} alt="Logo" className="h-8" />}
       {!justImg && (
         <span className="text-xl font-semibold">
-          Expen<span className="text-primary">See</span>
+          S<span className="text-primary">par</span>
         </span>
       )}
     </div>

@@ -17,8 +17,8 @@ export const sendWelcomeEmail = async (email: string, name: string) => {
 
   const msg = {
     to: email,
-    from: process.env.RESEND_FROM_EMAIL || 'support@contact.expensee.tech',
-    subject: 'Chào mừng đến với Expensee!',
+    from: process.env.RESEND_FROM_EMAIL || 'Spar <support@spar.app>',
+    subject: 'Chào mừng đến với Spar!',
     html
   }
 
@@ -42,7 +42,7 @@ export const sendVerificationEmail = async (email: string, token: string) => {
   const msg = {
     to: email,
     from: process.env.RESEND_FROM_EMAIL || '',
-    subject: 'Xác minh email của bạn cho Expensee',
+    subject: 'Xác minh email của bạn cho Spar',
     html
   }
 

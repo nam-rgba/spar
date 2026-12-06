@@ -1,6 +1,6 @@
-# Starer UI Admin
+# Spar
 
-Giao diện quản lý cửa hàng: đăng nhập, chọn cửa hàng, rồi quản lý món ăn, danh mục, nguyên liệu, vật tư, nhà cung cấp, đơn vị và bàn.
+Giao diện quản lý spa: đăng nhập, chọn cơ sở, rồi quản lý món ăn, danh mục, nguyên liệu, vật tư, nhà cung cấp, đơn vị và bàn.
 
 Ứng dụng là SPA React, gọi API backend qua Axios. Phiên đăng nhập và cửa hàng đang chọn được giữ bằng Redux Persist.
 

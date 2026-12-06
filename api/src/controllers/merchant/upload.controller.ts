@@ -24,7 +24,7 @@ class UploadController {
       statusCode: 200,
       data: await CloudinaryService.uploadImageFromLocal({
         filePath: absolutePath,
-        folder: 'expensee',
+        folder: 'spar',
         resourceType: 'image'
       })
     }).send(res)

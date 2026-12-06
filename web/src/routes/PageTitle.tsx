@@ -11,7 +11,7 @@ const PageTitle = ({
   const location = useLocation();
 
   useEffect(() => {
-    document.title = "Expensee" + (title ? ` - ${title}` : "");
+    document.title = "Spar" + (title ? ` - ${title}` : "");
   }, [title, location]);
   return (
     <>

@@ -11,7 +11,7 @@ const EmailSent = () => {
       <h3 className="text-2xl font-semibold mb-3">Kiểm tra email của bạn</h3>
       <p className="">
         Chúng tôi đã gửi 1 email đến địa chỉ email của bạn để xác nhận tạo mới
-        tài khoản Expensee.
+        tài khoản Spar.
       </p>
       <p>
         Vui lòng kiểm tra email và bấm vào đường link xác nhận được đính kèm.
