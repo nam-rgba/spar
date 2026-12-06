@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* 1. Khai báo Dark Mode Variant cho Tailwind v4 */
+@custom-variant dark (&:is(.dark *));
+
+/* 2. Cấu hình Theme Tokens cho Tailwind v4 */
+@theme {
+  /* Hệ màu Primary & Brand */
+  --color-primary: #165a50;
+  --color-secondary: #c2fd75;
+
+  /* Shadow Custom */
+  --shadow-custom:
+    0px 6px 24px 0px rgba(0, 0, 0, 0.05), 0px 0px 0px 1px rgba(0, 0, 0, 0.08);
+
+  /* Bảng màu Custom (Blue Violet & Steel Gray) */
+  --color-blue-violet-50: #efeeff;
+  --color-blue-violet-100: #e2e0ff;
+  --color-blue-violet-200: #cac7fe;
+  --color-blue-violet-300: #aaa5fc;
+  --color-blue-violet-400: #8881f8;
+  --color-blue-violet-500: #6b63f1;
+  --color-blue-violet-600: #4f46e5;
+  --color-blue-violet-700: #4038ca;
+  --color-blue-violet-800: #3730a3;
+  --color-blue-violet-900: #332e81;
+  --color-blue-violet-950: #1e1b4b;
+
+  --color-steel-gray-50: #f2f3fb;
+  --color-steel-gray-100: #e7e9f8;
+  --color-steel-gray-200: #d3d6f2;
+  --color-steel-gray-300: #b8bce9;
+  --color-steel-gray-400: #9c9cdd;
+  --color-steel-gray-500: #8983d1;
+  --color-steel-gray-600: #776ac1;
+  --color-steel-gray-700: #6759a9;
+  --color-steel-gray-800: #544a89;
+  --color-steel-gray-900: #46416e;
+  --color-steel-gray-950: #1e1b2e;
+}
+
+/* 3. Tương thích Border default của Tailwind v3 (Nếu cần) */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+/* 4. Base Styles & Typography */
+@layer base {
+  html,
+  body {
+    font-family:
+      "Inter",
+      system-ui,
+      -apple-system,
+      sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    box-sizing: border-box !important;
+  }
+}
+
+/* 5. Keyframes & Animation Utilities Custom */
+@keyframes gradient-x {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(255, 174, 66, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 174, 66, 0.8);
+  }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 3s ease infinite;
+}
+
+body {
+  /* font-family: "Poppins", sans-serif; */
+  body {
+    font-family:
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+  }
+
+  font-style: normal;
+}

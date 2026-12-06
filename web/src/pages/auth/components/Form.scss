@@ -1,0 +1,28 @@
+.form-container {
+  min-height: 485px;
+  width: 440px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 3px rgba(160, 160, 160, 0.1);
+  border: 1px solid #e6e6e6;
+  padding: 40px;
+  gap: 4px;
+}
+
+.email-container {
+  min-height: 360px;
+  width: 400px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logo-container {
+  display: flex;
+  justify-items: start;
+  margin-bottom: 6px;
+}

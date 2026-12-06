@@ -1,0 +1,25 @@
+@use "../abstracts" as *;
+
+:root {
+  --color-primary: #165a50;
+  --color-primary-hover: #165a50;
+  --color-bg: #ffffff;
+  --color-text: #1f2937;
+  --color-secondary: #c2fd75;
+
+  // tailwind mapping
+  --color-gray2: #e5e7eb;
+
+  --font-base: #{$font-family-base};
+}
+
+body {
+  font-family: var(--font-base);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+p {
+  font-size: 14px;
+}

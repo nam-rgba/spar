@@ -1,0 +1,105 @@
+@use "../abstracts" as *;
+
+.btn {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0px 12px;
+  line-height: 18px;
+  border-radius: 6px;
+  height: 34px;
+
+  &--small-action {
+    padding: 2px;
+    border: 1px solid #f1f1f1 !important;
+    position: relative;
+    width: 2rem;
+    height: 2rem;
+
+    &:hover {
+      background-color: #f1f1f1;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 2px rgba(204, 163, 0, 0.2);
+    }
+
+    &:active {
+      transform: translateY(0); // Hiệu ứng khi click giữ
+    }
+  }
+
+  &--search-action {
+    border: 1px solid #e5e7eb !important;
+    background-color: var(--color-primary);
+  }
+
+  &--primary-no-animation {
+    @extend .btn;
+    background-color: var(--color-primary);
+    color: #e5e7eb;
+    overflow: hidden;
+    transition:
+      color 0.3s ease,
+      border-color 0.3s ease;
+    position: relative;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      z-index: -1;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+
+  &--primary {
+    @extend .btn;
+    background-color: var(--color-primary);
+    color: #e5e7eb;
+    overflow: hidden;
+    transition:
+      color 0.3s ease,
+      border-color 0.3s ease;
+    position: relative;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #ffffff;
+      z-index: -1;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    &:hover {
+      color: var(--color-primary);
+      background-color: var(--color-primary) !important;
+      border-color: var(--color-primary) !important;
+      &::before {
+        transform: scaleX(1);
+      }
+    }
+  }
+
+  &--secondary {
+    @extend .btn;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    color: #3d3d3d;
+    background-color: #ffffff;
+
+    &:hover {
+      background-color: #f1f1f1;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.ip {
+  align-items: center;
+  background-color: #fff;
+  border-color: oklch(0.92 0.004 286.32);
+  border-radius: 6px;
+  border-style: solid;
+  border-width: 0.666667px;
+  box-shadow: #0000 0px 0px 0px 0px;
+  color: oklch(0.141 0.005 285.823);
+  display: flex;
+  font-family: ui-sans-serif;
+  font-size: 13px;
+  gap: 6px;
+  line-height: 18.5714px;
+  padding: 0px 12px;
+}
+
+.ip-short {
+  align-items: center;
+  background-color: #fff;
+  border-color: oklch(0.92 0.004 286.32);
+  border-radius: 6px;
+  border-style: solid;
+  border-width: 0.666667px;
+  box-shadow: #0000 0px 0px 0px 0px;
+  color: oklch(0.141 0.005 285.823);
+  display: flex;
+  font-family: ui-sans-serif;
+  font-size: 13px;
+  gap: 6px;
+  line-height: 18.5714px;
+  width: 200px;
+  padding: 0px 6px;
+  height: 34px;
+}
