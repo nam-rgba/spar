@@ -29,7 +29,9 @@ Chi tiết giao diện nằm ở [`web/README.md`](web/README.md).
 
 **Mobile**
 
-- React Native 0.85
+- Expo SDK 58, React Native 0.88, TypeScript
+- Expo Router, NativeWind, Redux Toolkit, TanStack Query, Axios
+- i18next (vi/en), Zod, React Hook Form
 
 ## Yêu cầu
 
@@ -102,12 +104,17 @@ Dev server mở tại [http://localhost:3000](http://localhost:3000). `FRONTEND_
 ### 3. Mobile
 
 ```bash
-cd mobile
-npm install
-npm start
+cd mobile/spar
 ```
 
-Android: `npm run android`. iOS: cài CocoaPods rồi `npm run ios`. Xem [`mobile/README.md`](mobile/README.md).
+Cài các dependency theo hướng dẫn tại [`mobile/spar/README.md`](mobile/spar/README.md), sau đó:
+
+```bash
+pnpm install
+pnpm start
+```
+
+Android: `pnpm android`. iOS: cài CocoaPods rồi `pnpm ios`. Xem [`mobile/spar/README.md`](mobile/spar/README.md).
 
 ## API
 
